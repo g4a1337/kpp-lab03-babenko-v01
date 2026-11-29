@@ -1,0 +1,34 @@
+LR03 V1: arrays
+Part A: 1D array, compressMode=1 (remove negative)
+Initial: [-5, -3, -1, 1, 3, 5, 7, 9, 11, 13]
+min=-5, max=13, sum=40
+Sorted: [-5, -3, -1, 1, 3, 5, 7, 9, 11, 13]
+Swap[0,9]: [13, -3, -1, 1, 3, 5, 7, 9, 11, -5]
+Compressed: [13, 1, 3, 5, 7, 9, 11]
+Before change: equals(alias,clone,copyOf,arraycopy) = true, true, true, true
+Same reference: alias=true, clone=false
+Modified original/alias: [113, 1, 3, 5, 7, 9, 11]
+clone: [13, 1, 3, 5, 7, 9, 11]
+copyOf: [13, 1, 3, 5, 7, 9, 11]
+arraycopy: [13, 1, 3, 5, 7, 9, 11]
+After change: equals(alias,clone,copyOf,arraycopy) = true, false, false, false
+Part B: matrix 3x4
+[11, 12, 13, 14]
+[21, 22, 23, 24]
+[31, 32, 33, 34]
+Rows[0,2] swapped:
+[31, 32, 33, 34]
+[21, 22, 23, 24]
+[11, 12, 13, 14]
+Columns[0,3] swapped:
+[34, 32, 33, 31]
+[24, 22, 23, 21]
+[14, 12, 13, 11]
+Part C: jagged rows=3, base=2
+[101, 102]
+[201, 202, 203]
+[301, 302, 303, 304]
+Part D: object array
+[Student_1_1: 70, Student_1_2: 71, Student_1_3: 72, Student_1_4: 73, Student_1_5: 74]
+Best student: Student_1_5: 74
+Program finished.
